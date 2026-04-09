@@ -587,9 +587,9 @@ export default function MeshGradientGenerator() {
               {/* Compact color swatches */}
               <div style={{ display: "flex", flexDirection: "column", gap: 16, flex: 1, minWidth: 200, alignItems: "flex-start" }}>
                 <span style={{ fontSize: 10, color: "#999", letterSpacing: "0.08em", textTransform: "uppercase", fontFamily: "inherit" }}>Colors</span>
-                <div style={{ display: "flex", flexWrap: "wrap", alignItems: "flex-start", justifyContent: "space-between", gap: 8, width: "100%" }}>
+                <div style={{ display: "flex", flexWrap: "wrap", alignItems: "flex-start", justifyContent: "space-between", gap: 12, width: "100%" }}>
                   {nodes.map((node, i) => (
-                    <div key={i} style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 8, width: 52, overflow: "visible" }}>
+                    <div key={i} style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: 12, width: 52, overflow: "visible" }}>
                       <label className="swatch-wrap" style={{ position: "relative", cursor: "pointer", display: "block", width: 52, height: 52, overflow: "visible" }}>
                         <div style={{
                           width: 52, height: 52, borderRadius: 12, background: node.color,
